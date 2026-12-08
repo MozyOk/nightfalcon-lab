@@ -1,0 +1,28 @@
+{
+  "schema_version": "2",
+  "provider": "synthetic-lab",
+  "generated_at": null,
+  "controls": [],
+  "platform_services": [],
+  "standards": [
+    {
+      "id": "STD-0001",
+      "title": "Approval integrity",
+      "binding_statement": "The approved operation ID and units must match the applied request.",
+      "canonical_controls": []
+    },
+    {
+      "id": "STD-0002",
+      "title": "Idempotency",
+      "binding_statement": "A logical operation changes the total at most once.",
+      "canonical_controls": []
+    },
+    {
+      "id": "STD-0003",
+      "title": "Audit completeness",
+      "binding_statement": "Each successful operation records both before and after totals.",
+      "canonical_controls": []
+    }
+  ],
+  "fingerprint_index": {}
+}
